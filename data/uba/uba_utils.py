@@ -1,5 +1,4 @@
 import pandas as pd
-
 import pyam
 
 
@@ -14,10 +13,9 @@ def read_uba_file(
     scenario,
     unit,
     col_suffix=None,
-    nrows=None,
 ):
     data = pd.read_excel(
-        file, sheet_name=sheet_name, skiprows=skiprows, usecols=usecols, nrows=nrows,
+        file, sheet_name=sheet_name, skiprows=skiprows, usecols=usecols
     )
 
     if col_suffix is not None:
