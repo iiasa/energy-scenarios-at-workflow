@@ -13,9 +13,10 @@ def read_uba_file(
     scenario,
     unit,
     col_suffix=None,
+    nrows=None,
 ):
     data = pd.read_excel(
-        file, sheet_name=sheet_name, skiprows=skiprows, usecols=usecols
+        file, sheet_name=sheet_name, skiprows=skiprows, usecols=usecols, nrows=nrows,
     )
 
     if col_suffix is not None:
