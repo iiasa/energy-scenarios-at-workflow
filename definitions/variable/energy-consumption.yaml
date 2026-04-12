@@ -1,5 +1,6 @@
 - Final Energy:
     description: Final energy consumption by all end-use sectors and all fuels
+      including ambient heat, geothermal and solar thermal energy,
       excluding transmission/distribution losses
     unit: TJ
 - Final Energy [by Carrier]|{Final Energy Carrier}:
@@ -16,11 +17,6 @@
     unit: TJ
 
 # aggregate categories where detailed reporting is not possible
-- Final Energy [incl. Ambient Heat]:
-    description: Final energy consumption by all end-use sectors and all fuels
-      including ambient heat, geothermal and solar thermal energy, 
-      excluding transmission/distribution losses
-    unit: TJ
 - Final Energy [by Carrier]|Hydrogen and E-Fuels:
     description: Consumption of synthetic liquid fuels and hydrogen from renewable
       sources
