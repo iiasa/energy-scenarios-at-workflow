@@ -31,11 +31,6 @@
         description: heat delivered from district heating grids
     - Ambient Heat:
         description: ambient heat using heat pumps, geothermal and solar thermal energy
-    - District Heat and Ambient Heat:
-        description: heat delivered from district heating grids and ambient heat using
-          heat pumps, geothermal and solar thermal energy
-        note: This variable should only be used if separate reporting of district heat
-          and ambient heat is not possible.
     - Other:
         description: other sources or carriers
 
@@ -52,3 +47,8 @@
         description: renewables including biomass, green hydrogen and ambient heat
         note: This variable should only be used if separate reporting of renewables is
           not possible.
+    - District Heat and Ambient Heat:
+        description: heat delivered from district heating grids and ambient heat using
+          heat pumps, geothermal and solar thermal energy
+        note: This variable should only be used if separate reporting of district heat
+          and ambient heat is not possible.
