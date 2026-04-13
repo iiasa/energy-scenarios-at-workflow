@@ -8,7 +8,7 @@ def _is_year_column(x, col_suffix):
         return True
     try:
         return x == str(int(x))
-    except:
+    except TypeError:
         return False
 
 def read_uba_file(
